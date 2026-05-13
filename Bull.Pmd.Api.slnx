@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bull.Pmd.Api/Bull.Pmd.Api.csproj" />
+  <Project Path="Bull.Pmd.Business/Bull.Pmd.Business.csproj" />
+  <Project Path="Bull.Pmd.Common/Bull.Pmd.Common.csproj" />
+  <Project Path="Bull.Pmd.Data/Bull.Pmd.Data.csproj" />
+</Solution>
